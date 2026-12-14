@@ -2,21 +2,31 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-direction: row;
 
     padding: 12px 24px;
-    background-color: #1e1e2e;
+    background-color: #9c3c05;
 }
 
 /* Logo */
-.nav-logo a {
-    color: #ffffff;
-    font-size: 24px;
+.nav-title h1{
+    color: #ffe572;
+    font-size: 32px;
     font-weight: bold;
     text-decoration: none;
 }
 
+.navbar-nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-direction: row;
+    list-style: none;
+}
+
 /* Navigation Links */
-.nav-links {
+.nav-link {
+    color: #ffc526;
     display: flex;
     align-items: center;
     gap: 16px;
@@ -26,15 +36,7 @@
     padding: 0;
 }
 
-/* Individual Link */
-.nav-links a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.3s ease;
-}
-
-/* Hover Effect for Links */
-.nav-links a:hover {
-    color: #ff6f61;
+.nav-link:hover {
+    color: #ffef61;
+    font-weight: bold;
 }

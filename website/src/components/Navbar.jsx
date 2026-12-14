@@ -3,8 +3,8 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="navbar-brand">
-        <h2>My Website</h2>
+      <div className="nav-title">
+        <h1>My Website</h1>
       </div>
       <ul className="navbar-nav">
         <li className="nav-item">

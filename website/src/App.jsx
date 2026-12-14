@@ -13,13 +13,13 @@ function App() {
         </section>
 
         <section id="about">
-          <h1>About Us</h1>
-          <p>This section contains information about us.</p>
+          <h1>About Me</h1>
+          <p>Hello names Jay, Nice to meet ya. I love working with various medias to funnle my creative spirit into. This site will show you the various skills i have and projects I have created over the years.</p>
         </section>
 
         <section id="contact">
-          <h1>Contact Us</h1>
-          <p>This section contains contact information.</p>
+          <h1>Contact Me</h1>
+          <p>Feel Free to send me iquiries at jj.mejia042@gmail.com</p>
         </section>
       </main>
     </>
