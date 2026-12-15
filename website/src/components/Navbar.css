@@ -3,14 +3,14 @@
     justify-content: space-between;
     align-items: center;
     flex-direction: row;
-
     padding: 12px 24px;
-    background-color: #9c3c05;
+    background-color: var(--bg-primary);
+    border-bottom: 2px solid var(--border-primary);
 }
 
 /* Logo */
 .nav-title h1{
-    color: #ffe572;
+    color: var(--text-primary);
     font-size: 32px;
     font-weight: bold;
     text-decoration: none;
@@ -26,17 +26,17 @@
 
 /* Navigation Links */
 .nav-link {
-    color: #ffc526;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 18px;
     display: flex;
     align-items: center;
-    gap: 16px;
-
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
 }
 
 .nav-link:hover {
-    color: #ffef61;
+    text-decoration: underline;
     font-weight: bold;
 }

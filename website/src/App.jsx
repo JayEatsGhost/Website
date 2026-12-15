@@ -1,10 +1,14 @@
 import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Footer from './components/Footer';
 import './App.css';
 
 function App() {
   return (
     <>
       <Navbar />
+
+      <Hero />
 
       <main>
         <section id="home">
@@ -22,6 +26,8 @@ function App() {
           <p>Feel Free to send me iquiries at jj.mejia042@gmail.com</p>
         </section>
       </main>
+
+      <Footer />
     </>
   );
 }
