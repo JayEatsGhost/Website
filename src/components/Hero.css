@@ -51,6 +51,7 @@
     font-weight: bold;
     transition: 0.2s;
     background-color: var(--accent);
+    color: var(--text-h);
 }
 
 .hero-button:hover {
@@ -59,5 +60,5 @@
 
 .hero-button.secondary {
     background-color: var(--accent-bg);
-    color: var(--accent);
+    color: var(--text-h);
 }

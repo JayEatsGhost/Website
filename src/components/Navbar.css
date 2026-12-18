@@ -3,16 +3,22 @@
     justify-content: space-between;
     align-items: center;
     flex-direction: row;
-    padding: 12px 24px;
-    background-color: var(--bg-primary);
-    border-bottom: 2px solid var(--border-primary);
+    padding: 0px 24px;
+    margin: 10px 24px;
+    border-radius: 30px;
+    background-color: var(--accent-bg);
+    border: 2px solid var(--accent-border);
 }
 
 /* Logo */
-.nav-title h1{
-    color: var(--text-primary);
+.nav-title {
     font-size: 32px;
     font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-title-link {
+    color: var(--text-h);
     text-decoration: none;
 }
 
@@ -26,22 +32,27 @@
 
 /* Navigation Links */
 .nav-link {
-    color: var(--text-primary);
+    color: var(--text);
     text-decoration: none;
     font-size: 18px;
+    font-weight: bold;
     display: flex;
     align-items: center;
     list-style: none;
-    margin: 0px;
+    margin: 0px 10px;
     padding: 0px;
 }
 
 .nav-link:hover {
-    text-decoration: underline;
+    color: var(--text-h);
+    border-radius: 15px;
     font-weight: bold;
 }
 
 .nav-link.active {
     font-weight: bold;
-    text-decoration: underline;
+    color: var(--text-h);
+    border-radius: 15px;
+    background-color: var(--accent-bg);
+    padding: 5px 10px;
 }

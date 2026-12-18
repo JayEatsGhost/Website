@@ -5,7 +5,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="nav-title">
-        <NavLink to="/" end className="nav-link">
+        <NavLink to="/" end className="nav-title-link">
           My Website
         </NavLink>
       </div>

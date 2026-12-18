@@ -1,25 +1,20 @@
 :root {
-  --text: #7359bb;
-  --text-h: #4517c5;
-  --text-primary: #4e2caa;
-  --text-secondary: #6f58ad;
-  --bg: #c0b5ff;
-  --bg-primary: #a586d8;
-  --bg-secondary: #8e48ff;
-  --border: #432f64;
-  --border-primary: #976ed8;
-  --code-bg: #6000ff;
-  --accent: #6000ff;
-  --accent-bg: rgba(159, 99, 236, 0.5);
-  --accent-border: rgba(96, 40, 139, 0.5);
+  --text: #b88e76;
+  --text-h: #642407;
+  --accent: #d6b27c;
+  --border: #694030;
+  --bg: #dbbd97;
+
+  --accent-bg: #fff6e94b;
+  --accent-border: #bb8456;
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: 'Sofia Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: 'Sofia Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: 'Sofia Sans', ui-monospace, Consolas, monospace;
+  --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
+  font: 20px/145% var(--sans);
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
@@ -39,11 +34,11 @@ body {
 }
 
 #root {
-  width: 1126px;
+
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
-  border-inline: 1px solid var(--border);
+
   min-height: 100svh;
   display: flex;
   flex-direction: column;
