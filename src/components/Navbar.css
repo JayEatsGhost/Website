@@ -40,3 +40,8 @@
     text-decoration: underline;
     font-weight: bold;
 }
+
+.nav-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+}

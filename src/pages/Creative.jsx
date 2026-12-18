@@ -1,22 +1,14 @@
-import Navbar from '../components/Navbar';
-import Footer from '../components/Footer';
-import './Creative.css';
+//import './Creative.css';
 
-function App() {
+function Creative() {
     return (
         <>
-            <Navbar />
-
-            <main>
-                <section id="creative">
-                    <h1>Creative Work</h1>
-                    <p>This is the creative work section of my website.</p>
-                </section>
-            </main>
-            
-            <Footer />
+            <section id="creative">
+                <h1>Creative Work</h1>
+                <p>This is the creative work section of my website.</p>
+            </section>
         </>
     );
 }
 
-export default App;
+export default Creative;

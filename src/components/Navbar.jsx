@@ -1,38 +1,39 @@
+import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
   return (
     <nav className="navbar">
       <div className="nav-title">
-        <a href="/" className="nav-link">
+        <NavLink to="/" end className="nav-link">
           My Website
-        </a>
+        </NavLink>
       </div>
       <ul className="navbar-nav">
         <li className="nav-item">
-          <a href="/" className="nav-link">
+          <NavLink to="/" end className="nav-link">
             Home
-          </a>
+          </NavLink>
         </li>
         <li className="nav-item">
-          <a href="/about" className="nav-link">
+          <NavLink to="/about" className="nav-link">
             About
-          </a>
+          </NavLink>
         </li>
         <li className="nav-item">
-          <a href="/contact" className="nav-link">
+          <NavLink to="/contact" className="nav-link">
             Contact
-          </a>
+          </NavLink>
         </li>
         <li className="nav-item">
-          <a href="/programming" className="nav-link">
+          <NavLink to="/program" className="nav-link">
             Programming Work
-          </a>
+          </NavLink>
         </li>
         <li className="nav-item">
-          <a href="/creative" className="nav-link">
+          <NavLink to="/creative" className="nav-link">
             Creative Work
-          </a>
+          </NavLink>
         </li>
       </ul>
     </nav>
