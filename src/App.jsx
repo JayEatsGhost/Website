@@ -7,7 +7,6 @@ import Program from './pages/Program';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
-import './App.css';
 
 function App() {
   return (

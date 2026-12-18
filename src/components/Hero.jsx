@@ -12,7 +12,7 @@ function Hero() {
                     I am a passionate web developer and designer, creating beautiful and functional websites.
                 </p>
                 <div className="hero-buttons">
-                    <Link to="/programming" className="hero-button">
+                    <Link to="/program" className="hero-button">
                         Programming Work
                     </Link>
 
